@@ -1,0 +1,128 @@
+@import './variables.css';
+
+:root {
+    --w-g1: calc(180px * var(--scale));
+    --w-g2: calc(80px * var(--scale));
+    --w-g3: calc(160px * var(--scale));
+    --w-g4: calc(510px * var(--scale));
+    --w-g5: calc(70px * var(--scale));
+    --w-g6: calc(140px * var(--scale));
+    --w-g7: calc(70px * var(--scale));
+    --w-g8: calc(190px * var(--scale));
+
+    /* Offset from top-left corner (padding + Montmorency to Angrignon) */
+    --off-g-x: calc(var(--p-x) + 170px * var(--scale));
+    --off-g-y: calc(var(--p-y) + 800px * var(--scale));
+}
+
+.green div div {
+    background-color: #009639;
+}
+
+/* Angrignon -> De l'Église */
+#gl1 {
+    width: var(--w-g1); 
+    left: var(--off-g-x);
+    top: var(--off-g-y);
+}
+
+/* De l'Église -> Charlevoix */
+#gl2 {
+    width: var(--w-g2);
+    left: calc(var(--off-g-x) + var(--w-g1));
+    top: calc(var(--off-g-y));
+    transform: rotate(-45deg);
+}
+
+/* Charlevoix -> Lionel-Groulx */
+#gl3 {
+    width: var(--w-g3);
+    left: calc(var(--off-g-x) + var(--w-g1) + var(--w-g2) / 2 * sqrt(2));
+    top: calc(var(--off-g-y) - var(--w-g2) / 2 * sqrt(2));
+    transform: rotate(-135deg);
+}
+
+/* Atwater -> Frontenac */
+#gl4 {
+    width: var(--w-g4);
+    left: calc(var(--off-g-x) + var(--w-g1) + (var(--w-g2) - var(--w-g3)) / 2 * sqrt(2));
+    top: calc(var(--off-g-y) - (var(--w-g2) + var(--w-g3)) / 2 * sqrt(2));
+    transform: rotate(-45deg);
+}
+
+/* Frontenac -> Préfontaine */
+#gl5 {
+    width: var(--w-g5);
+    left: calc(var(--off-g-x) + var(--w-g1) + (var(--w-g2) - var(--w-g3) + var(--w-g4)) / 2 * sqrt(2));
+    top: calc(var(--off-g-y) - (var(--w-g2) + var(--w-g3) + var(--w-g4)) / 2 * sqrt(2));
+    transform: rotate(-135deg);
+}
+
+/* Préfontaine -> Viau */
+#gl6 {
+    width: var(--w-g6);
+    left: calc(var(--off-g-x) + var(--w-g1) + (var(--w-g2) - var(--w-g3) + var(--w-g4) - var(--w-g5)) / 2 * sqrt(2));
+    top: calc(var(--off-g-y) - (var(--w-g2) + var(--w-g3) + var(--w-g4) + var(--w-g5)) / 2 * sqrt(2));
+    transform: rotate(-45deg);
+}
+
+/* Viau -> Assomption */
+#gl7 {
+    width: var(--w-g7);
+    left: calc(var(--off-g-x) + var(--w-g1) + (var(--w-g2) - var(--w-g3) + var(--w-g4) - var(--w-g5) + var(--w-g6)) / 2 * sqrt(2));
+    top: calc(var(--off-g-y) - (var(--w-g2) + var(--w-g3) + var(--w-g4) + var(--w-g5) + var(--w-g6)) / 2 * sqrt(2));
+    transform: rotate(-135deg);
+}
+
+/* Assomption -> Honoré-Beaugrand */
+#gl8 {
+    width: var(--w-g8);
+    left: calc(var(--off-g-x) + var(--w-g1) + (var(--w-g2) - var(--w-g3) + var(--w-g4) - var(--w-g5) + var(--w-g6) - var(--w-g7)) / 2 * sqrt(2));
+    top: calc(var(--off-g-y) - (var(--w-g2) + var(--w-g3) + var(--w-g4) + var(--w-g5) + var(--w-g6) + var(--w-g7)) / 2 * sqrt(2));
+    transform: rotate(-45deg);
+}
+
+#gc1 {
+    left: calc(var(--off-g-x) - 10px * var(--scale));
+    top: var(--off-g-y);
+}
+
+#gc2 {
+    left: calc(var(--off-g-x) + var(--w-g1) - 10px * var(--scale));
+    top: calc(var(--off-g-y));
+}
+
+#gc3 {
+    left: calc(var(--off-g-x) + var(--w-g1) + var(--w-g2) / 2 * sqrt(2) - 10px * var(--scale));
+    top: calc(var(--off-g-y) - var(--w-g2) / 2 * sqrt(2));
+}
+
+#gc4 {
+    left: calc(var(--off-g-x) + var(--w-g1) + (var(--w-g2) - var(--w-g3)) / 2 * sqrt(2) - 10px * var(--scale));
+    top: calc(var(--off-g-y) - (var(--w-g2) + var(--w-g3)) / 2 * sqrt(2));
+}
+
+#gc5 {
+    left: calc(var(--off-g-x) + var(--w-g1) + (var(--w-g2) - var(--w-g3) + var(--w-g4)) / 2 * sqrt(2) - 10px * var(--scale));
+    top: calc(var(--off-g-y) - (var(--w-g2) + var(--w-g3) + var(--w-g4)) / 2 * sqrt(2));
+}
+
+#gc6 {
+    left: calc(var(--off-g-x) + var(--w-g1) + (var(--w-g2) - var(--w-g3) + var(--w-g4) - var(--w-g5)) / 2 * sqrt(2) - 10px * var(--scale));
+    top: calc(var(--off-g-y) - (var(--w-g2) + var(--w-g3) + var(--w-g4) + var(--w-g5)) / 2 * sqrt(2));
+}
+
+#gc7 {
+    left: calc(var(--off-g-x) + var(--w-g1) + (var(--w-g2) - var(--w-g3) + var(--w-g4) - var(--w-g5) + var(--w-g6)) / 2 * sqrt(2) - 10px * var(--scale));
+    top: calc(var(--off-g-y) - (var(--w-g2) + var(--w-g3) + var(--w-g4) + var(--w-g5) + var(--w-g6)) / 2 * sqrt(2));
+}
+
+#gc8 {
+    left: calc(var(--off-g-x) + var(--w-g1) + (var(--w-g2) - var(--w-g3) + var(--w-g4) - var(--w-g5) + var(--w-g6) - var(--w-g7)) / 2 * sqrt(2) - 10px * var(--scale));
+    top: calc(var(--off-g-y) - (var(--w-g2) + var(--w-g3) + var(--w-g4) + var(--w-g5) + var(--w-g6) + var(--w-g7)) / 2 * sqrt(2));
+}
+
+#gc9 {
+    left: calc(var(--off-g-x) + var(--w-g1) + (var(--w-g2) - var(--w-g3) + var(--w-g4) - var(--w-g5) + var(--w-g6) - var(--w-g7) + var(--w-g8)) / 2 * sqrt(2) - 10px * var(--scale));
+    top: calc(var(--off-g-y) - (var(--w-g2) + var(--w-g3) + var(--w-g4) + var(--w-g5) + var(--w-g6) + var(--w-g7) + var(--w-g8)) / 2 * sqrt(2));
+}

@@ -1,0 +1,68 @@
+@import './variables.css';
+
+:root {
+    --w-o1: calc(185px * var(--scale));
+    --w-o2: calc(620px * var(--scale));
+    --w-o3: calc(420px * var(--scale));
+    --w-o4: calc(530px * var(--scale));
+}
+
+.orange div div {
+    background-color: #EE7624;
+}
+
+/* Montmorency -> Cartier */
+#ol1 {
+    width: var(--w-o1);
+    left: var(--p-x);
+    top: var(--p-y);
+}
+
+/* Cartier -> Berri-UQAM */
+#ol2 {
+    width: var(--w-o2);
+    left: calc(var(--p-x) + var(--w-o1));
+    top: calc(var(--p-y));
+    transform: rotate(45deg);
+}
+
+/* Champ-de-Mars -> Lionel-Groulx */
+#ol3 {
+    width: var(--w-o3);
+    left: calc(var(--p-x) + var(--w-o1) + var(--w-o2) / 2 * sqrt(2));
+    top: calc(var(--p-y) + var(--w-o2) / 2 * sqrt(2));
+    transform: rotate(135deg);
+}
+
+/* Place-Saint-Henri -> Côte-Vertu */
+#ol4 {
+    width: var(--w-o4);
+    transform: rotate(-135deg);
+    left: calc(var(--p-x) + var(--w-o1) + (var(--w-o2) - var(--w-o3)) / 2 * sqrt(2));
+    top: calc(var(--p-y) + (var(--w-o2) + var(--w-o3)) / 2 * sqrt(2));
+}
+
+#oc1 {
+    left: calc(var(--p-x) - 10px * var(--scale));
+    top: var(--p-y);
+}
+
+#oc2 {
+    left: calc(var(--p-x) + var(--w-o1) - 10px * var(--scale));
+    top: calc(var(--p-y));
+}
+
+#oc3 {
+    left: calc(var(--p-x) + var(--w-o1) + var(--w-o2) / 2 * sqrt(2) - 10px * var(--scale));
+    top: calc(var(--p-y) + var(--w-o2) / 2 * sqrt(2));
+}
+
+#oc4 {
+    left: calc(var(--p-x) + var(--w-o1) + (var(--w-o2) - var(--w-o3)) / 2 * sqrt(2) - 10px * var(--scale));
+    top: calc(var(--p-y) + (var(--w-o2) + var(--w-o3)) / 2 * sqrt(2));
+}
+
+#oc5 {
+    left: calc(var(--p-x) + var(--w-o1) + (var(--w-o2) - var(--w-o3) - var(--w-o4)) / 2 * sqrt(2) - 10px * var(--scale));
+    top: calc(var(--p-y) + (var(--w-o2) + var(--w-o3) - var(--w-o4)) / 2 * sqrt(2));
+}

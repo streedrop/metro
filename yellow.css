@@ -1,0 +1,43 @@
+@import './variables.css';
+
+:root {
+    --w-y1: calc(190px * var(--scale));
+    --w-y2: calc(60px * var(--scale));
+    /* Offset from top-left corner (padding + Montmorency to Berri-UQAM) */
+    --off-y-x: calc(var(--p-x) + 550px * var(--scale));
+    --off-y-y: calc(var(--p-y) + 370px * var(--scale));
+}
+
+.yellow div div {
+    background-color: #FFD200;
+}
+
+/* Berri-UQAM -> Jean-Drapeau */
+#yl1 {
+    width: var(--w-y1);
+    left: var(--off-y-x);
+    top: var(--off-y-y);
+}
+
+/* Jean-Drapeau -> Longueuil-Université-De-Sherbrooke */
+#yl2 {
+    width: var(--w-y2);
+    left: calc(var(--off-y-x) + var(--w-y1));
+    top: calc(var(--off-y-y));
+    transform: rotate(-45deg);
+}
+
+#yc1 {
+    left: calc(var(--off-y-x) - 10px * var(--scale));
+    top: var(--off-y-y);
+}
+
+#yc2 {
+    left: calc(var(--off-y-x) + var(--w-y1) - 10px * var(--scale));
+    top: calc(var(--off-y-y));
+}
+
+#yc3 {
+    left: calc(var(--off-y-x) + var(--w-y1) + var(--w-y2) / 2 * sqrt(2) - 10px * var(--scale));
+    top: calc(var(--off-y-y) - var(--w-y2) / 2 * sqrt(2));
+}

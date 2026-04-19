@@ -1,0 +1,58 @@
+@import './variables.css';
+
+:root {
+    --w-b1: calc(290px * var(--scale));
+    --w-b2: calc(140px * var(--scale));
+    --w-b3: calc(320px * var(--scale));
+    
+    /* Offset from top-left corner (padding + Montmorency to Angrignon) */
+    --off-b-x: calc(var(--p-x) + 160px * var(--scale));
+    --off-b-y: calc(var(--p-y) + 570px * var(--scale));
+}
+
+.blue div div {
+    background-color: #005DB9;
+}
+
+/* Snowdon -> Édouard-Montpetit */
+#bl1 {
+    width: var(--w-b1);
+    left: var(--off-b-x);
+    top: var(--off-b-y);
+    transform: rotate(-45deg);
+}
+
+/* Snowdon -> Édouard-Montpetit */
+#bl2 {
+    width: var(--w-b2);
+    left: calc(var(--off-b-x) + var(--w-b1) / 2 * sqrt(2));
+    top: calc(var(--off-b-y) - var(--w-b1) / 2 * sqrt(2));
+    transform: rotate(-135deg);
+}
+
+#bl3 {
+    width: var(--w-b3);
+    left: calc(var(--off-b-x) + (var(--w-b1) - var(--w-b2)) / 2 * sqrt(2));
+    top: calc(var(--off-b-y) - (var(--w-b1) + var(--w-b2)) / 2 * sqrt(2));
+    transform: rotate(-45deg);
+}
+
+#bc1 {
+    left: calc(var(--off-b-x) - 10px * var(--scale));
+    top: var(--off-b-y);
+}
+
+#bc2 {
+    left: calc(var(--off-b-x) + var(--w-b1) / 2 * sqrt(2) - 10px * var(--scale));
+    top: calc(var(--off-b-y) - var(--w-b1) / 2 * sqrt(2));
+}
+
+#bc3 {
+    left: calc(var(--off-b-x) + (var(--w-b1) - var(--w-b2)) / 2 * sqrt(2) - 10px * var(--scale));
+    top: calc(var(--off-b-y) - (var(--w-b1) + var(--w-b2)) / 2 * sqrt(2));
+}
+
+#bc4 {
+    left: calc(var(--off-b-x) + (var(--w-b1) - var(--w-b2) + var(--w-b3)) / 2 * sqrt(2) - 10px * var(--scale));
+    top: calc(var(--off-b-y) - (var(--w-b1) + var(--w-b2) + var(--w-b3)) / 2 * sqrt(2));
+}

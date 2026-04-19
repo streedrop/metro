@@ -1,0 +1,83 @@
+@import './variables.css';
+
+:root {
+    --zone-size: calc(100px * var(--scale));
+    --logo-size: calc(80px * var(--scale));
+    --center: calc(50px * var(--scale));
+    /* Outer and inner circle sizes */
+    --o-c-size: calc(66.88px * var(--scale));
+    --i-c-size: calc(49.44px * var(--scale));
+    /* Arrow center and sides sizes */
+    --a-c-width: calc(8.72px * var(--scale));
+    --a-c-height: calc(43.6px * var(--scale));
+    --a-s-width: calc(9.44px * var(--scale));
+    --a-s-height: calc(33.44px * var(--scale));
+}
+
+.logo {
+    position: relative;
+
+    height: var(--zone-size);
+    width: var(--zone-size);
+}
+
+.logo div {
+    position: absolute;
+}
+
+.logo .blue {
+    background-color: #005695;
+}
+
+.logo .white {
+    background-color: white;
+}
+
+.logo .background {
+    width: var(--logo-size);
+    height: var(--logo-size);
+    top: calc(var(--center) - var(--logo-size) / 2);
+    left: calc(var(--center) - var(--logo-size) / 2);
+}
+
+.logo .outer-circle {
+    --size: 66.88px;
+    width: var(--o-c-size);
+    height: var(--o-c-size);
+    border-radius: 50%;
+    top: calc(var(--center) - var(--o-c-size) / 2);
+    left: calc(var(--center) - var(--o-c-size) / 2);
+}
+
+.logo .inner-circle {
+    width: var(--i-c-size);
+    height: var(--i-c-size);
+    border-radius: 50%;
+    top: calc(var(--center) - var(--i-c-size) / 2);
+    left: calc(var(--center) - var(--i-c-size) / 2);
+}
+
+.logo .arrow-middle {
+    width: var(--a-c-width);
+    height: var(--a-c-height);
+    top: calc(var(--center) - var(--i-c-size) / 2);
+    left: calc(var(--center) - var(--a-c-width) / 2);
+}
+
+.logo .arrow-left {
+    width: var(--a-s-width);
+    height: var(--a-s-height);
+    top: calc(62px * var(--scale));
+    left: calc(var(--center) - var(--a-s-width) / 2);
+    transform-origin: 50% 14%;
+    transform: rotate(135deg);
+}
+
+.logo .arrow-right {
+    width: var(--a-s-width);
+    height: var(--a-s-height);
+    top: calc(62px * var(--scale));
+    left: calc(var(--center) - var(--a-s-width) / 2);
+    transform-origin: 50% 14%;
+    transform: rotate(-135deg);
+}

@@ -1,0 +1,5 @@
+:root {
+    --scale: 1;
+    --p-x: calc(70px * var(--scale)); /* Padding X axis */
+    --p-y: calc(70px * var(--scale)); /* Padding Y axis */
+}
